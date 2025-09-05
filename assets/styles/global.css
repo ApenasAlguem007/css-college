@@ -1,0 +1,13 @@
+/* criador de tema */
+
+:root{
+
+    --light: #FFFFFF;
+    --light2: #6AAAC7;
+    --bl-light: #6CAAC8;
+    --bl-light2: #4B8BAC;
+    --bl-dark: #367395;
+    --bl-dark2: #20597F;
+    --dark: #000000;
+
+}
